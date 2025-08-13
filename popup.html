@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Buddy Settings</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      background: linear-gradient(45deg, #8B47B5, #F7F7F7);
+      color: hsla(120, 1%, 17%, 0.998);
+      width: 260px;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #292929;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 12px;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 6px;
+    }
+
+    select {
+      width: 100%;
+      padding: 4px;
+      font-size: 14px;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h2>⚙️ Student Buddy Settings</h2>
+
+  <!-- Platform toggles -->
+  <label><input type="checkbox" id="leetcode" /> Enable LeetCode</label>
+  <label><input type="checkbox" id="hackerrank" /> Enable HackerRank</label>
+  <label><input type="checkbox" id="codechef" /> Enable CodeChef</label>
+
+  <!-- AI Model Selector -->
+  <label for="modelSelector">🤖 AI Model:</label>
+  <select id="modelSelector">
+    <option value="mistralai/mistral-7b-instruct">Mistral 7B</option>
+    <option value="openai/gpt-3.5-turbo">GPT-3.5 Turbo</option>
+  </select>
+
+  <script src="popup.js"></script>
+</body>
+</html>

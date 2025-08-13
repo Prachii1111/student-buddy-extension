@@ -1,0 +1,50 @@
+    {
+    "manifest_version": 3,
+    "name": "Student Buddy",
+    "version": "1.0",
+    "description": "Get hints, approaches, and questions for coding problems on LeetCode and more!",
+    "icons": {
+        "16": "icons/dummy.png",
+        "48": "icons/buddy.png",
+        "128": "icons/help.png"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+        "16": "icons/dummy.png",
+        "48": "icons/buddy.png",
+        "128": "icons/help.png"
+        }
+    },
+    "permissions": ["scripting", "activeTab", "storage"],
+    "host_permissions": [
+        "https://api.openrouter.ai/*"
+    ],
+    "background": {
+        "service_worker": "content/background.js"
+    },  
+    
+    "content_scripts": [
+        {
+        "matches": [
+            "*://leetcode.com/*", 
+            "*://www.hackerrank.com/*",
+            "*://hackerrank.com/*",
+            "*://www.codechef.com/*", 
+            "*://*.codechef.com/*"
+        ] ,
+        "js": [
+            "content/utils.js",
+            "content/modal.js",
+            "content/ai.js",
+            "content/hints.js",
+            "content/leetcode.js",
+            "content/hackerrank.js",
+            "content/codechef.js",
+            "content/content.js"
+        ],
+        "css": ["styles.css"],
+        "run_at": "document_idle"
+        }
+    ]
+    }

@@ -1,0 +1,20 @@
+#studentBuddyBtn {
+    position: fixed !important;
+    bottom: 20px !important;
+    right: 20px !important;
+    z-index: 9999 !important;
+    padding: 12px 18px !important;
+    background: linear-gradient(to right, #007bff, #00bfff) !important;
+    color: #fff !important;
+    font-weight: bold !important;
+    border: none !important;
+    border-radius: 10px !important;
+    cursor: pointer !important;
+    font-size: 15px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+    transition: all 0.3s ease !important;
+}
+
+#studentBuddyBtn:hover {
+    background: linear-gradient(to right, #0056b3, #0088cc) !important;
+}
