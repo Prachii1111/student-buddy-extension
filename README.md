@@ -1,4 +1,4 @@
-**🧑‍🎓 Student Buddy - AI Coding Assistant Chrome Extension**
+## 👨🏻‍🎓Student Buddy - AI Coding Assistant Chrome Extension
 
 **Student Buddy** is an extension that provides AI-powered coding assistance for students, helping them with coding problems on platforms like LeetCode. It uses the AI model (e.g., GPT-3.5 Mistral AI model) to generate code solutions and explanations.
 
